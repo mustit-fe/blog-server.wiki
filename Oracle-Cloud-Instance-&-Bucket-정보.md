@@ -13,7 +13,7 @@ $ cd ~/.ssh$ chmod 600 ssh-key-2023-06-21.key
 ④ .ssh 디렉토리 안에 config 파일 작성
 $ vi config
 
-### 파일 내용 ###
+파일 내용
 
 Host oracle-cloud
 HostName 123.123.123.123
