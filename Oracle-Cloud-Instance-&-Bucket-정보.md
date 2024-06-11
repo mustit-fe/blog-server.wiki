@@ -30,7 +30,7 @@ IdentityFile : 전용키 경로 <br/>
 <br/>
 모든 설정이 끝났으니 터미널에서 아래 명령어를 실행시켜서 원격접속을 한다. <br/>
 $ ssh oracle-cloud <br/>
-<br/> 
+<br/>
 ssh 원격접속후 timedatectl 명령어를 사용해서 Timezone을 확인하고 Asia/Seoul이 아니라면 아래 명령어를 실행하여 timezone을 Asia/Seoul로 수정한다. <br/>
 <br/>
 Timezone 확인 <br/>
