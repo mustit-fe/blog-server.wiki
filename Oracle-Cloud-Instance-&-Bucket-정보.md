@@ -19,26 +19,26 @@ Host oracle-cloud <br/>
 HostName 123.123.123.123 <br/>
 User opc <br/>
 IdentityFile ~/.ssh/ssh-key-2023-06-21.key <br/>
- 
+<br/>
 설명 <br/>
 Host : 터미널에서 인스턴스 ssh 접속 시 사용할 이름 <br/>
 HostName : 위에서 생성한 인스턴스의 공용 IP 주소 <br/>
 User : opc(인스턴스 생성시 default 로 사용자 명이 opc 로 생성됨) <br/>
 IdentityFile : 전용키 경로 <br/>
-
+<br/>
 입력후 저장한다.
 <br/>
 모든 설정이 끝났으니 터미널에서 아래 명령어를 실행시켜서 원격접속을 한다. <br/>
 $ ssh oracle-cloud <br/>
- 
+<br/> 
 ssh 원격접속후 timedatectl 명령어를 사용해서 Timezone을 확인하고 Asia/Seoul이 아니라면 아래 명령어를 실행하여 timezone을 Asia/Seoul로 수정한다. <br/>
-
+<br/>
 Timezone 확인 <br/>
 $ timedatectl <br/>
-
+<br/>
 Timezone 변경 <br/>
 $ sudo timedatectl set-timezone Asia/Seoul <br/>
-
+<br/>
 Oracle Cloud Instance 정보 <br/>
  - Public IP Address : 158.180.73.197 <br/>
  - Private IP Address : 10.0.0.158  <br/>
