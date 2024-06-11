@@ -32,10 +32,10 @@ IdentityFile : 전용키 경로
 $ ssh oracle-cloud
  
 ssh 원격접속후 timedatectl 명령어를 사용해서 Timezone을 확인하고 Asia/Seoul이 아니라면 아래 명령어를 실행하여 timezone을 Asia/Seoul로 수정한다.
-# Timezone 확인
+- Timezone 확인
 $ timedatectl
 
-# Timezone 변경
+- Timezone 변경
 $ sudo timedatectl set-timezone Asia/Seoul
 
 2. Oracle Cloud Instance 정보 
