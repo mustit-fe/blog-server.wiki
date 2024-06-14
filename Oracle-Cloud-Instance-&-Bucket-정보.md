@@ -16,11 +16,10 @@ $ `cd ~/.ssh$ chmod 600 ssh-key-2023-06-21.key` <br/>
 $ `vi config` <br/>
 
 파일 내용
-**이때 아래의 HostName을 우리 IP로 변경!!!**
 <br/>
 ```
 Host oracle-cloud
-HostName 123.123.123.123
+HostName 158.180.73.197
 User opc
 IdentityFile ~/.ssh/ssh-key-2023-06-21.key
 ```
