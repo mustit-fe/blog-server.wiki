@@ -3,7 +3,7 @@ Oracle Cloud Instance SSH 접속 방법
 ① 다운로드 디렉토리에 키를 다운 받았을 경우 다운로드 파일로 이동 <br/>
 $ cd Downloads/ <br/> 
 <br/>
-② 전용키와 공용키를 .ssh 디렉토리로 복사(.ssh 디렉토리가 없다면 생성 : mkdir ~./ssh)<br/>
+② 전용키와 공용키를 .ssh 디렉토리로 복사 **(.ssh 디렉토리가 없다면 생성 : mkdir ~./ssh)** <br/>
 $ cp ssh-key-2023-06-21.key ~/.ssh <br/>
 $ cp ssh-key-2023-06-21.key.pub ~/.ssh <br/>
 <br/>
@@ -14,6 +14,7 @@ $ cd ~/.ssh$ chmod 600 ssh-key-2023-06-21.key <br/>
 $ vi config <br/>
 
 파일 내용
+**이때 HostName을 우리 IP로 변경**
 <br/>
 Host oracle-cloud <br/>
 HostName 123.123.123.123 <br/>
